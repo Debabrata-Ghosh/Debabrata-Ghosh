@@ -1,12 +1,30 @@
 # Hi, I'm Debabrata 👋
 
-Senior Full-Stack Developer (8+ yrs) specializing in **Laravel / PHP**, shipping backend systems end-to-end — API design, database, caching, queues, WebSockets, and deployment — for remote teams across the US and Europe.
+**Senior Software Engineer — Laravel · Python · AI Integration**
 
-- 🔭 Currently building backend services and WordPress integrations at **Art.Africa** (remote, UK)
-- 🛠️ Core stack: Laravel, MySQL/PostgreSQL, Redis, REST APIs, React/Vue, Node.js, Django
-- 🔌 Integrations: Stripe, PayPal, Paystack, Printful, WooCommerce, OpenAI API, SMS gateways
-- 🌐 Portfolio: **[debabrata-ghosh.github.io](https://debabrata-ghosh.github.io)**
-- 📫 Reach me: debabrata.ghosh.portfolio@gmail.com
+8+ years building production backend and full-stack systems for remote teams in the UK and Europe.
+I design APIs, model data, ship to production, and increasingly build LLM-powered features:
+document AI, RAG, multi-agent workflows and semantic search.
+
+### 🛠 What I work with
+- **Backend:** PHP, Laravel, Filament, Livewire, Node.js, Django, FastAPI
+- **AI & LLM:** OpenAI, Claude API, LangChain, Pinecone, Vertex AI, OCR
+- **Frontend & Mobile:** React, Next.js, TypeScript, Vue, Flutter
+- **Data & DevOps:** MySQL, PostgreSQL, Redis, Docker, AWS, Linux
+
+### 🏗 What I've shipped
+- Crypto exchanges, wallets and real-time trading platforms
+- AI document platform: PDF chat, OCR and auto-splitting
+- Marketplaces, ride-hailing, parking and food-delivery systems
+- Flutter apps with real-time AI responses
+
+> Most of my production work is client code under NDA.
+> The repos pinned below are my own projects.
+
+### 📫 Reach me
+[Portfolio](https://debabrata-ghosh.github.io) · [Email](mailto:debabrata.ghosh.portfolio@gmail.com)
+
+Open to remote backend, full-stack and AI engineering roles.
 
 ---
 
